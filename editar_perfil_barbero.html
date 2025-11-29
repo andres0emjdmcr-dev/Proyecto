@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Editar Perfil | Barbero</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="login_admi.css" rel="stylesheet">
+</head>
+<body class="login-body"> 
+    <video autoplay muted loop id="video-fondo">
+        <source src="video/1478368_People_Technology_3840x2160.mp4" type="video/mp4">
+        Tu navegador no soporta el video de fondo.
+    </video>
+    <div class="container d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+        <div class="card p-4 shadow login-card" style="max-width: 600px; width: 100%;">
+            
+            <h2 class="text-center mb-4">Editar Mi Información</h2>
+            
+            <form action="guardar_perfil.php" method="POST" enctype="multipart/form-data">
+                
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre de Barbero / Display Name</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" value="Barbero Juan" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="descripcion" class="form-label">Descripción o Biografía</label>
+                    <textarea class="form-control" id="descripcion" name="descripcion" rows="3">Soy experto en cortes clásicos y modernos, con 5 años de experiencia.</textarea>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="foto" class="form-label">Foto de Perfil (JPG, PNG)</label>
+                    <input type="file" class="form-control" id="foto" name="foto">
+                </div>
+                
+                <hr style="border-color: #454545;">
+                
+                <div class="mb-3">
+                    <label for="clave_actual" class="form-label">Contraseña Actual</label>
+                    <input type="password" class="form-control" id="clave_actual" name="clave_actual" required>
+                </div>
+                
+                <div class="mb-4">
+                    <label for="clave_nueva" class="form-label">Nueva Contraseña (Opcional)</label>
+                    <input type="password" class="form-control" id="clave_nueva" name="clave_nueva">
+                </div>
+                
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+                </div>
+            </form>
+            
+            <p class="mt-4 text-center">
+                <a href="panel_barbero.html" class="text-secondary">← Volver al Panel</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

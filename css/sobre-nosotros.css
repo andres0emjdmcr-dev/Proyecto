@@ -1,0 +1,21 @@
+.section-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    
+    background: var(--light-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--subtle-border);
+    
+    color: var(--text-color);
+}
+
+h2 {
+    text-align: center;
+    color: var(--accent-color);
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}

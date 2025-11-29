@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel de Administración | Barbería</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="login_admi.css" rel="stylesheet">
+</head>
+
+<body class="admin-body">
+  <div class="container py-5">
+    <!-- ENCABEZADO -->
+    <div class="admin-header shadow-lg">
+      <h1 class="fw-bold">¡Bienvenido, Administrador!</h1>
+      <p class="lead text-light">Panel central de gestión del sistema Barbería</p>
+      <hr class="my-4 border-secondary">
+      <p class="text-light">Administra barberos, servicios, citas, usuarios y reportes del sistema.</p>
+      <a class="btn btn-mostaza btn-lg mt-3" href="seleccion_rol.html">Cerrar Sesión</a>
+    </div>
+
+    <!-- SECCIONES -->
+    <div class="row mt-5 g-4 text-center">
+      <div class="col-md-4">
+        <div class="card card-panel h-100">
+          <div class="card-body">
+            <h4 class="card-title text-warning mb-3">Gestión de Barberos</h4>
+            <p class="card-text">Consulta, agrega o elimina barberos activos del sistema.</p>
+            <button class="btn btn-mostaza mt-3" id="btnBarberos">Ver Barberos</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-panel h-100">
+          <div class="card-body">
+            <h4 class="card-title text-warning mb-3">Gestión de Servicios</h4>
+            <p class="card-text">Agrega nuevos servicios o modifica los existentes fácilmente.</p>
+            <button class="btn btn-mostaza mt-3" id="btnServicios">Ver Servicios</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-panel h-100">
+          <div class="card-body">
+            <h4 class="card-title text-warning mb-3">Reportes y Estadísticas</h4>
+            <p class="card-text">Consulta reportes de citas, servicios más solicitados y desempeño.</p>
+            <button class="btn btn-mostaza mt-3" id="btnReportes">Ver Reportes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTENEDOR -->
+    <div id="panelContenido" class="mt-5 text-center"></div>
+  </div>
+
+  <!-- BOTÓN FLOTANTE -->
+  <button id="btnAddBarbero" class="floating-btn" title="Agregar Barbero">
+    <i class="bi bi-person-plus-fill"></i>
+  </button>
+
+  <!-- MODAL PARA NUEVO BARBERO -->
+  <div id="barberModal" class="modal-overlay">
+    <div class="modal-content">
+      <h3>Agregar Nuevo Barbero</h3>
+      <form id="barberForm">
+        <input type="text" id="nombreBarbero" placeholder="Nombre completo" required>
+        <input type="text" id="especialidadBarbero" placeholder="Especialidad" required>
+        <input type="text" id="telefonoBarbero" placeholder="Teléfono" required>
+        <div class="modal-actions">
+          <button type="submit" class="btn-admin w-100 mb-2">Agregar</button>
+          <button type="button" id="closeModal" class="btn btn-secondary w-100">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="panel_admin.js"></script>
+</body>
+</html>

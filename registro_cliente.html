@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registro de Clientes | Barbería</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="login_admi.css" rel="stylesheet">
+</head>
+<body class="login-body"> 
+    <video autoplay muted loop id="video-fondo">
+        <source src="video/1478368_People_Technology_3840x2160.mp4" type="video/mp4">
+        Tu navegador no soporta el video de fondo.
+    </video>
+
+    <div class="container d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+        <div class="card p-4 shadow login-card" style="max-width: 450px; width: 100%;">
+            
+            <h2 class="text-center mb-4">Registro de Cliente</h2>
+            
+            <form action="registrar_cliente.php" method="POST">
+                
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre Completo</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="telefono" class="form-label">Teléfono</label>
+                    <input type="tel" class="form-control" id="telefono" name="telefono" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">Correo Electrónico</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="clave" class="form-label">Contraseña</label>
+                    <input type="password" class="form-control" id="clave" name="clave" required>
+
+                    <button class="btn btn-outline-secondary" type="button" id="togglePassword" style="border-color: var(--mostaza-oscuro); color: var(--mostaza-oscuro); background-color: #333333;">
+                        👁️
+                    </button>
+                </div>
+                
+                <div class="mb-4">
+                    <label for="confirmar_clave" class="form-label">Confirmar Contraseña</label>
+                    <input type="password" class="form-control" id="confirmar_clave" name="confirmar_clave" required>
+                </div>
+                
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary">Registrarme</button>
+                </div>
+            </form>
+            
+            <p class="mt-4 text-center">
+                <a href="login_cliente.html" class="text-secondary">← Ya tengo una cuenta</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      
+        const togglePassword = document.querySelector('#togglePassword');
+        const password = document.querySelector('#clave');
+    
+   
+        togglePassword.addEventListener('click', function (e) {
+            const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+            password.setAttribute('type', type);
+  
+        });
+    </script>
+</body>
+</html>
